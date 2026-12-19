@@ -10,9 +10,9 @@
 ![Sandip University](https://img.shields.io/badge/Sandip%20University-Nashik-7C3AED?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-<a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://muse.ai/s/portfolio-page-vxa74cyxhjpxul/NFYC7yP-KVsWsNtt7UlNoI6XzkA-OwkzzegHLY0AeQg"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/akhil-kumar-chidella-74719b2b8/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:chidellaakhilkumar@gmail.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/akhilkumar15"><img src="https://img.shields.io/badge/GitHub-1a1a2e?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=akhilkumar15&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS)
@@ -27,10 +27,10 @@
 
 I'm a final-year **B.Tech AI/ML** student building end-to-end machine learning systems — from raw data preprocessing to deployed, user-facing applications. My focus sits at the intersection of **applied NLP, retrieval-augmented systems, and predictive modeling**, with a product-engineering mindset: every project I ship has a live demo, not just a notebook.
 
-Currently interning as an **ML Engineer at NAT IT Services Pvt Ltd**, building a production RAG pipeline for document question-answering over large-scale PDFs.
+Completed an **ML/AI internship at NAT IT Services Pvt Ltd (June–August 2026)**, where I built a RAG pipeline for document question-answering over large-scale PDFs. Now looking for AI/ML engineer and internship roles.
 
 ```yaml
-Role: AI/ML Engineering Intern
+Role: Final-year B.Tech AI/ML · ex-ML Intern, NAT IT Services
 Focus: NLP · RAG Systems · Predictive Modeling
 Philosophy: Ship it, measure it, improve it
 Open To: AI/ML Internships · Full-time AI/ML Engineer roles · Research collaborations
@@ -98,7 +98,7 @@ Role-based mock interview platform supporting 5+ job roles, with an automated sc
 
 | Stack | Scale | Performance | Impact | Repository |
 |---|---|---|---|---|
-| Python, NLP, Streamlit | 5+ job roles | Evaluation time cut from 5 min → <3 sec | Removes manual review bottleneck | [Live Demo](#) |
+| Python, NLP, Streamlit | 5+ job roles | Evaluation time cut from 5 min → <3 sec | Removes manual review bottleneck | [AI Interview Simulator](https://github.com/akhilkumar15/ai-interview-simulator) |
 
 Designed to replace slow, manual interview evaluation with a deterministic, explainable scoring pipeline — deployed as a live, interactive tool rather than a static script.
 
@@ -118,15 +118,11 @@ Packaged as a standalone executable — covers desktop automation, system monito
 </details>
 
 <details>
-<summary><b>⚙️ AI-Driven Predictive Maintenance System (In Progress)</b></summary>
+<summary><b>⌚ IoT Wearable-Sensor Framework for Athletes (Capstone · Published)</b></summary>
 
-Capstone project predicting Remaining Useful Life (RUL) of industrial engines from IoT sensor time-series data.
+Capstone project: an IoT wearable-sensor-based framework for integrated injury risk prediction, nutrition monitoring, and future health forecasting in athletes.
 
-| Stack | Scale | Models | Evaluation | Repository |
-|---|---|---|---|---|
-| Python, Pandas, Scikit-learn, XGBoost | 20,000+ engine cycles, 18 sensor features | Random Forest, XGBoost | RMSE, MAE | Private (in progress) |
-
-Feature engineering and model development on multivariate time-series data, moving from raw sensor logs to regression-based failure prediction.
+📄 **Published paper:** [IoT Wearable-Sensor-Based Framework for Integrated Injury Risk Prediction, Nutrition Monitoring, and Future Health Forecasting in Athletes](https://doi.org/10.68296/IJVAST20260108) — IJVAST (International Journal of Vast Advancements in Science and Technology), Volume 1, Issue 12, December 2026. Co-author (author 2 of 5).
 
 </details>
 
@@ -148,9 +144,9 @@ Built during ML internship at NAT IT Services — covers chunking, embedding, ve
 ### 💼 Experience
 
 **Machine Learning Intern** — NAT IT Services Pvt Ltd
-*Jun 2026 – Present · Hyderabad, India*
+*Jun 2026 – Aug 2026 · Hyderabad, India*
 
-Building a RAG-based PDF Question Answering System enabling natural-language search over large-scale documents, with source-referenced answers. Also performed Playwright-based web scraping automation for structured extraction of medical conference abstracts.
+Built a RAG-based PDF Question Answering System enabling natural-language search over large-scale documents, with source-referenced answers. Also performed Playwright-based web scraping automation for structured extraction of medical conference abstracts.
 
 `LangChain` `FAISS` `HuggingFace` `Ollama` `Streamlit` `Playwright`
 
@@ -162,6 +158,7 @@ Building a RAG-based PDF Question Answering System enabling natural-language sea
 
 | Recognition | Details |
 |---|---|
+| Published Research Paper | Co-author, IJVAST Vol. 1 Issue 12 (Dec 2026) — [DOI: 10.68296/IJVAST20260108](https://doi.org/10.68296/IJVAST20260108) |
 | HackX Hackathon Participant | Jan 2026 — built a practical solution under time constraints |
 | Kaggle Housing Prices Competition | Submitted predictions validating Intro to ML coursework |
 
@@ -248,8 +245,7 @@ Learning:
   - Production-grade LLM application design
 
 Building:
-  - AI-Driven Predictive Maintenance System (capstone)
-  - RAG-based PDF QA System (internship)
+  - IoT wearable-sensor framework for athletes (capstone, published in IJVAST)
 
 Exploring:
   - Agentic workflows with LangChain
@@ -267,10 +263,10 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:chidellaakhilkumar@gmail.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/akhil-kumar-chidella-74719b2b8/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/akhilkumar15"><img src="https://img.shields.io/badge/GitHub-1a1a2e?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://muse.ai/s/portfolio-page-vxa74cyxhjpxul/NFYC7yP-KVsWsNtt7UlNoI6XzkA-OwkzzegHLY0AeQg"><img src="https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 

@@ -25,7 +25,7 @@
 
 ### 👋 About Me
 
-I'm a final-year **B.Tech AI/ML** student building end-to-end machine learning systems — from raw data preprocessing to deployed, user-facing applications. My focus sits at the intersection of **applied NLP, retrieval-augmented systems, and predictive modeling**, with a product-engineering mindset: every project I ship has a live demo, not just a notebook.
+I'm a final-year **B.Tech AI/ML** student building end-to-end machine learning systems — from raw data preprocessing to deployed, user-facing applications. My focus sits at the intersection of **applied NLP, retrieval-augmented systems, and predictive modeling**, with a product-engineering mindset: I like shipping working applications with live demos where possible, not just notebooks.
 
 Completed an **ML/AI internship at NAT IT Services Pvt Ltd (June–August 2026)**, where I built a RAG pipeline for document question-answering over large-scale PDFs. Now looking for AI/ML engineer and internship roles.
 

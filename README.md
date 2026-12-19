@@ -152,17 +152,6 @@ Python automation that extracts conference presentation data from the EAACI Virt
 
 </details>
 
-<details>
-<summary><b>🧭 Aegis Planner Lab — Agentic AI Control Loop</b></summary>
-
-Lab project implementing and testing a minimal agentic AI control loop (Goal → Plan → Execute → Evaluate) with strict separation between AI reasoning and deterministic execution. Single-goal execution, used for experimentation and validation before merging stable logic into the main project.
-
-| Focus | Repository |
-|---|---|
-| Agentic AI, control loops, reasoning/execution separation | Private repo |
-
-</details>
-
 ---
 
 ### 💼 Experience

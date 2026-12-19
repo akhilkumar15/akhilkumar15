@@ -120,7 +120,7 @@ Packaged as a standalone executable — covers desktop automation, system monito
 <details>
 <summary><b>⌚ IoT Wearable-Sensor Framework for Athletes (Capstone · Published)</b></summary>
 
-Capstone project: an IoT wearable-sensor-based framework for integrated injury risk prediction, nutrition monitoring, and future health forecasting in athletes.
+Capstone project (**athlete-health-intelligence**, private repo): an IoT wearable-sensor-based framework for integrated injury risk prediction, nutrition monitoring, and future health forecasting in athletes.
 
 📄 **Published paper:** [IoT Wearable-Sensor-Based Framework for Integrated Injury Risk Prediction, Nutrition Monitoring, and Future Health Forecasting in Athletes](https://doi.org/10.68296/IJVAST20260108) — IJVAST (International Journal of Vast Advancements in Science and Technology), Volume 1, Issue 12, December 2026. Co-author (author 2 of 5).
 
@@ -136,6 +136,30 @@ Enterprise-style document QA system allowing natural-language queries over large
 | LangChain, FAISS, HuggingFace Embeddings, Ollama, Streamlit | 500–1000 page documents | Vector similarity search | Local LLM inference | Private (NAT IT Services) |
 
 Built during ML internship at NAT IT Services — covers chunking, embedding, vector storage, and retrieval-augmented answer generation with citations.
+
+</details>
+
+---
+
+<details>
+<summary><b>🕷️ EAACI Scraper — Conference Data Automation</b></summary>
+
+Python automation that extracts conference presentation data from the EAACI Virtual Conference website and populates an Excel template automatically — navigates the schedule, applies filters, opens every presentation, and extracts presentation ID, URL, title, authors & affiliations, presenting author and abstract.
+
+| Stack | Output | Repository |
+|---|---|---|
+| Python, Playwright, OpenPyXL | Formatted Excel workbook | Private repo |
+
+</details>
+
+<details>
+<summary><b>🧭 Aegis Planner Lab — Agentic AI Control Loop</b></summary>
+
+Lab project implementing and testing a minimal agentic AI control loop (Goal → Plan → Execute → Evaluate) with strict separation between AI reasoning and deterministic execution. Single-goal execution, used for experimentation and validation before merging stable logic into the main project.
+
+| Focus | Repository |
+|---|---|
+| Agentic AI, control loops, reasoning/execution separation | Private repo |
 
 </details>
 
